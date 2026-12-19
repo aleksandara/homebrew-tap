@@ -1,6 +1,6 @@
 # Auto-updated by .github/workflows/release.yml for v0.1.0
 class HerdrTilish < Formula
-  desc "i3 / tmux-tilish style automatic tiling and layout switching for Herdr"
+  desc "i3 / sway style automatic tiling and layout switching for Herdr"
   homepage "https://github.com/aleksandara/herdr-tilish"
   version "0.1.0"
   license "MIT"

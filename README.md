@@ -27,7 +27,7 @@ brew untap aleksandara/tap
 
 | Formula | Description | Source |
 | ------- | ----------- | ------ |
-| `herdr-tilish` | i3 / `tmux-tilish` style automatic tiling and layout switching for Herdr | [aleksandara/herdr-tilish](https://github.com/aleksandara/herdr-tilish) |
+| `herdr-tilish` | i3 / sway style automatic tiling and layout switching for Herdr | [aleksandara/herdr-tilish](https://github.com/aleksandara/herdr-tilish) |
 
 ## Updating Formulae
 
